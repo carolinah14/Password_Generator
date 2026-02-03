@@ -1,58 +1,26 @@
-# Password_Generator
-PyPassword Generator 🔐
+# Password Generator (Python)
 
-This is a beginner-friendly Python script that generates a random, secure password based on the user’s chosen number of letters, symbols, and numbers.
-It was built to practice:
+A beginner-friendly Python console application that generates a secure, randomized password based on user-defined criteria. The user selects how many letters, symbols, and numbers the password should contain, and the program builds a shuffled password to avoid predictable patterns.
 
-loops (for loops)
+## ▶️ How to Run
 
-lists
+1. Make sure you have Python installed on your computer.
+2. Download or clone this repository.
+3. Open a terminal (or your preferred Python IDE).
+4. Navigate to the folder containing the file.
+5. Run the script using:
 
-the random module
+   python password_generator.py
 
-string construction
+6. Follow the prompts to generate a custom password.
 
-basic input handling
+## 🧠 Concepts Practiced
 
-How it Works
-
-The user chooses:
-
-how many letters
-
-how many symbols
-
-how many numbers
-
-The script collects random characters from each category.
-
-It shuffles everything to avoid predictable patterns.
-
-It outputs a completely randomized password.
-
-Technologies Used
-
-Python 3
-
-random.choice()
-
-random.shuffle()
-
-How to Run
-
-Make sure you have Python installed.
-
-Clone this repository or download the file.
-
-Run the script.
-
-
-Follow the prompts to generate your password.
-
-Sample Output
-Welcome to the PyPassword Generator!
-How many letters would you like in your password?
-How many symbols would you like?
-How many numbers would you like?
-
-Your new password is: aB8%k$1P!
+- User input with `input()`
+- Lists and list indexing
+- `for` loops
+- Random selection with `random.choice()`
+- Shuffling lists with `random.shuffle()`
+- `.append` to add items at the end of a list 
+- String construction and concatenation
+- Console-based program flow
